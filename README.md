@@ -123,7 +123,7 @@ Performed using Microsoft Excel.
 
 #### Outcome
 
-Generated business summaries and operational insights using Pivot Tables and Pivot Charts.
+Generated business summaries and operational insights using Pivot Tables.
 
 ---
 
@@ -172,7 +172,7 @@ https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/reports/Pivot%20ta
 
 ### Power BI Dashboard
 
-[![Dashboard](dashboard/Supply%20chain%20dashboard.png)](https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/dashboard/Supply%20chain%20dasboard.png)
+dashboard/Supply%20chain%20dashboard.png)](https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/dashboard/Supply%20chain%20dasboard.png
 
 ---
 
@@ -250,7 +250,7 @@ If you would like to discuss this project, collaborate, or connect regarding Dat
 https://www.linkedin.com/in/akash-chauhan-a79605397/
 
 **GitHub:**  
-(https://github.com/AKASH-aAI)
+https://github.com/AKASH-aAI
 
 ⭐ If you found this project useful, consider giving it a star.
 

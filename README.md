@@ -163,7 +163,10 @@ An interactive dashboard was created to monitor supply chain performance.
 
 ## 📈 Key Business Insights
 
+Graph+Insights :-
 https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/reports/Graph%2Binsights.pdf
+
+Pivot Table Report :-
 https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/reports/Pivot%20table%20%2B%20Insights.pdf
 
 ---
@@ -172,7 +175,7 @@ https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/reports/Pivot%20ta
 
 ### Power BI Dashboard
 
-dashboard/Supply%20chain%20dashboard.png)](https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/dashboard/Supply%20chain%20dasboard.png
+https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/dashboard/Supply%20chain%20dasboard.png
 
 ---
 

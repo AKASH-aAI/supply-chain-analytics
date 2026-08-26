@@ -174,9 +174,7 @@ https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/reports/Pivot%20ta
 ## 📊 Dashboard Preview
 
 ### Power BI Dashboard
-
-https://github.com/AKASH-aAI/supply-chain-analytics/blob/main/dashboard/Supply%20chain%20dasboard.png
-
+https://github.com/AKASH-aAI/supply-chain-analytics/tree/main/dashboard
 ---
 
 ## 📄 Project Report
